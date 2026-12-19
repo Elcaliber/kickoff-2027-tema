@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Top 3 Tema Kick Off 2027 · DO IT GREATer · BIGIANT</title>
+<title>Tema Kick Off 2027: Cast &amp; Crew 2027 · DO IT GREATer · BIGIANT</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -78,21 +78,15 @@ footer{max-width:1120px;margin:30px auto 0;padding:0 16px;font-size:12px;color:v
 <body>
 <header>
   <div class="kicker">BIGIANT KICK OFF 2027 · 9 JANUARI · NEO SOHO</div>
-  <h1>DO IT <span>GREATer</span>: Top 3 tema</h1>
-  <p>Disaring dari 12 ide sebelumnya (<a href="index.html">lihat semua</a>). Tiap tema dilengkapi alur acara, dekor, gimmick, palet warna, dan papan referensi foto yang dikelompokkan per area.</p>
+  <h1>DO IT <span>GREATer</span>: Cast &amp; Crew 2027</h1>
+  <p>Tema terpilih. Semua peserta pakai kemeja BIGIANT, jadi semua yang datang adalah satu kru produksi. Lengkap dengan dresscode, alur acara, dekor, gaya layar, gimmick, dan palet warna.</p>
   <p><a href="ppt/KO27-Tema1-Cast-and-Crew-Film.pptx" download style="display:inline-block;margin-top:10px;background:#F2B705;color:#0B1F4D;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:20px">Download PPT Tema 1: Cast &amp; Crew (Film)</a></p>
 </header>
 <div class="wrap">
   <div class="card cmp">
-    <h2>Perbandingan singkat</h2>
-    <table>
-      <thead><tr><th>Tema</th><th>Kekuatan</th><th>Kemeriahan</th><th>Nyambung ke GREATer</th><th>Biaya tambahan</th><th>Risiko utama</th></tr></thead>
-      <tbody id="cmpb"></tbody>
-    </table>
-    <div class="keep"><b>Yang tetap sama di ketiga tema</b> (sudah diputuskan rapat 17–18 Des): backdrop 6 m “DO IT GREATer” (“er” sama besar, beda warna), photobooth 5 m “ARE YOU A GREATer” huruf 3D, bendera tangan, piala Premier Unit kertas. Tema cuma menambah suasana di sekelilingnya. Tanpa motif pesawat, balap, atau gaya 2026.</div>
+    <div class="keep"><b>Yang tetap sama </b> (sudah diputuskan rapat 17–18 Des): backdrop 6 m “DO IT GREATer” (“er” sama besar, beda warna), photobooth 5 m “ARE YOU A GREATer” huruf 3D, bendera tangan, piala Premier Unit kertas. Tema menambah suasana di sekelilingnya. Tanpa motif pesawat, balap, atau gaya 2026.</div>
   </div>
   <div class="card rd" id="redesign"><h2>Redesign poster, backdrop &amp; photobooth</h2><p class="rdp">Draft dari ChatGPT, mengikuti revisi 18 Des. Teks dan fakta sama persis dengan poster sekarang. Belum final; kalau disetujui, dirapikan ulang di Canva.</p><div class="rdg" id="rdg"></div></div>
-  <nav class="jump" id="jump"></nav>
   <div id="list"></div>
 </div>
 <footer>Gambar bertanda “Gambaran AI” dibuat di ChatGPT dari foto ruangan asli Neo Soho lt. 27, hanya gambaran suasana (bukan foto acara). Foto referensi lain dari Wikimedia Commons / Openverse dengan lisensi bebas (CC0 / Public Domain / CC BY / CC BY-SA); nama pembuat, lisensi, dan tautan sumber ada di bawah tiap foto. Draft internal untuk diskusi tim.</footer>
@@ -102,8 +96,7 @@ footer{max-width:1120px;margin:30px auto 0;padding:0 16px;font-size:12px;color:v
 <script src="top3-photos.js"></script>
 <script>
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const SCORE={film:[5,4,2],obor:[4,5,2],dapur:[3,4,1]};
-const cmpb=document.getElementById("cmpb"),list=document.getElementById("list"),jump=document.getElementById("jump");
+const list=document.getElementById("list");
 const lb=document.getElementById("lb");
 const credit=p=>p.ai?`${esc(p.c)} · ${esc(p.l)}`:`Foto: ${esc(p.c||"tanpa nama")} · ${esc(p.l)} · <a href="${esc(p.u)}" target="_blank" rel="noopener">sumber</a>`;
 const openLb=p=>{lb.querySelector("img").src=p.f;lb.querySelector("div").innerHTML=(p.tag?`<b>${esc(p.tag)}</b> · `:"")+credit(p);lb.style.display="flex"};
@@ -111,21 +104,20 @@ lb.onclick=e=>{if(e.target.tagName!=="A")lb.style.display="none"};
 (window.REDESIGN||[]).forEach(r=>{const f=document.createElement("figure");f.innerHTML=`<img loading="lazy" src="${esc(r.f)}" alt=""><figcaption><b>${esc(r.t)}</b>${esc(r.d)}</figcaption>`;f.onclick=()=>{lb.querySelector("img").src=r.f;lb.querySelector("div").innerHTML=`<b>${esc(r.t)}</b> · ${esc(r.d)}`;lb.style.display="flex"};document.getElementById("rdg").appendChild(f)});
 const dots=n=>"●".repeat(n)+"○".repeat(5-n);
 TOP3.forEach(t=>{
-  const s=SCORE[t.k];
-  cmpb.insertAdjacentHTML("beforeend",`<tr><td class="n">#${t.rank} ${esc(t.name)}</td><td>${esc(t.tag)}</td><td class="dots">${dots(s[0])}</td><td class="dots">${dots(s[1])}</td><td>${["","Rendah","Sedang","Tinggi"][s[2]]}</td><td>${esc(t.risk.split(";")[0])}</td></tr>`);
-  jump.insertAdjacentHTML("beforeend",`<a href="#${t.k}">#${t.rank} ${esc(t.name)}</a>`);
   const extra=(window.TOP3_PHOTOS||{})[t.k]||[];
   const old=((window.PHOTOS||{})[t.k]||[]).map(p=>({...p,tag:"Referensi awal"}));
   const ph=[...extra,...old];
   const hero=ph[0];
   const groups={};ph.forEach(p=>{(groups[p.tag]=groups[p.tag]||[]).push(p)});
   const el=document.createElement("section");el.className="card t";el.id=t.k;
-  el.innerHTML=`<div class="hero">${hero?`<img src="${esc(hero.f)}" alt="">`:""}<div class="ov"><span class="rank">#${t.rank} · ${esc(t.tag)}</span><h2>${esc(t.name)}</h2><div class="w">${esc(t.world)}</div></div></div>
+  el.innerHTML=`<div class="hero">${hero?`<img src="${esc(hero.f)}" alt="">`:""}<div class="ov"><span class="rank">Tema terpilih · ${esc(t.tag)}</span><h2>${esc(t.name)}</h2><div class="w">${esc(t.world)}</div></div></div>
   <div class="body">
     <div class="full"><div class="chain">${t.chain.map(c=>`<span>${esc(c)}</span>`).join("<i>→</i>")}</div></div>
     <div><h4>Kenapa tema ini</h4><p>${esc(t.why)}</p></div>
     <div><h4>Palet warna</h4><div class="pal">${t.pal.map(c=>`<b style="background:${c}" title="${c}"></b>`).join("")}<small>${esc(t.palName)}</small></div>
       <h4 style="margin-top:16px">Dekor (menempel ke elemen yang sudah fix)</h4><ul>${t.decor.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div>
+    <div><h4>Dresscode</h4><ul>${t.dress.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div>
+    <div><h4>Gaya slide di layar acara</h4><ul>${t.screen.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div>
     <div class="full"><h4>5 nilai GREAT dalam bahasa tema ini</h4><div class="great">${t.great.map(g=>`<div><b>${g[0]}</b><em>${esc(g[1])}</em>${esc(g[2])}</div>`).join("")}</div></div>
     <div><h4>Alur acara</h4><ol class="flow">${t.flow.map(f=>`<li><b>${esc(f[0])}:</b> ${esc(f[1])}</li>`).join("")}</ol></div>
     <div><h4>Gimmick</h4><ul>${t.gimmick.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>
@@ -137,7 +129,7 @@ TOP3.forEach(t=>{
   const grid=el.querySelector(".grid");
   Object.entries(groups).forEach(([tag,arr])=>arr.forEach(p=>{
     const f=document.createElement("figure");
-    f.innerHTML=`<img loading="lazy" src="${esc(p.f)}" alt=""><figcaption><b>${esc(tag)}</b>${credit(p)}</figcaption>`;
+    f.innerHTML=`<img loading="lazy" src="${esc(p.f)}" alt=""><figcaption><b>${esc(tag)}</b>${p.note?esc(p.note)+" · ":""}${credit(p)}</figcaption>`;
     f.onclick=e=>{if(e.target.tagName!=="A")openLb(p)};grid.appendChild(f);
   }));
   if(hero)el.querySelector(".hero").onclick=()=>openLb(hero);

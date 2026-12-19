@@ -3,13 +3,7 @@
 const AI = {c:"Gambaran AI (ChatGPT)", l:"dari foto ruangan asli Neo Soho", ai:true};
 window.TOP3_PHOTOS = {
   film: [
-    {...AI, f:"img/ai-panggung-film.jpg", tag:"Gambaran panggung dari belakang ruangan"},
-  ],
-  obor: [
-    {...AI, f:"img/ai-panggung-obor.jpg", tag:"Gambaran panggung dari belakang ruangan"},
-  ],
-  dapur: [
-    {...AI, f:"img/ai-panggung-dapur.jpg", tag:"Gambaran panggung dari belakang ruangan"},
+    {...AI, f:"img/ai-panggung-film.jpg", tag:"Gambaran panggung dari belakang ruangan", note:"versi lama: karpet merah & tiang tali sudah diganti lampu studio + kursi sutradara"},
   ],
 };
 // Redesign materi utama (sama untuk ketiga tema)
