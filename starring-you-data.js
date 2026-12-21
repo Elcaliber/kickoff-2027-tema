@@ -49,8 +49,3 @@ window.TOP3_PHOTOS = {
     {...AI, f:"img/sy-lorong-render.jpg", tag:"Gambaran lorong masuk: karpet merah + bintang Walk of Fame (21 Des)"},
   ],
 };
-window.REDESIGN = [
-  {f:"img/ai-poster-v1.jpg", t:"Poster story (redesign v1)", d:"Tanpa piala, latar navy bersih, “er” sama besar beda warna. Foto pembicara asli tidak diubah, QR tetap yang lama."},
-  {f:"img/ai-backdrop-v1.jpg", t:"Backdrop panggung 6 m (redesign v1)", d:"BIGIANT tegak, KICK OFF 2027 miring lebih kecil, tagline font tegas. 3600×1500."},
-  {f:"img/ai-photobooth-v1.jpg", t:"Photobooth 5 m (redesign v1)", d:"“ARE YOU A GREATer” huruf timbul, pola teks kecil transparan di latar, sepertiga bawah tetap lega untuk orang berfoto. 4000×2500."},
-];
